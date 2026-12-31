@@ -30,4 +30,26 @@ public class PaymentLinkItem {
 
   @JsonProperty("taxPercentage")
   private TaxPercentage taxPercentage;
+
+  /** Product code, at most 50 characters. Used for e-invoice integration. */
+  @JsonProperty("itemCode")
+  private String itemCode;
+
+  /**
+   * PaymentLinkItem without an item code
+   *
+   * @param name product name
+   * @param quantity quantity
+   * @param price price
+   * @param unit unit
+   * @param taxPercentage tax percentage
+   */
+  public PaymentLinkItem(
+      @NonNull String name,
+      @NonNull Integer quantity,
+      @NonNull Long price,
+      String unit,
+      TaxPercentage taxPercentage) {
+    this(name, quantity, price, unit, taxPercentage, null);
+  }
 }
