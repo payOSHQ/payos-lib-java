@@ -16,6 +16,8 @@ public enum TaxPercentage {
   ZERO(0),
   /** FIVE */
   FIVE(5),
+  /** EIGHT */
+  EIGHT(8),
   /** TEN */
   TEN(10);
 

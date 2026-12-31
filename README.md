@@ -16,7 +16,7 @@ Java 8 or later.
 Gradle
 
 ```groovy
-implementation 'vn.payos:payos-java:2.0.1'
+implementation 'vn.payos:payos-java:2.1.0'
 ```
 
 Maven
@@ -25,7 +25,7 @@ Maven
 <dependency>
     <groupId>vn.payos</groupId>
     <artifactId>payos-java</artifactId>
-    <version>2.0.1</version>
+    <version>2.1.0</version>
 </dependency>
 ```
 

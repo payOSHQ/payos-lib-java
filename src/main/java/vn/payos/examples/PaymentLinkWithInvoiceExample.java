@@ -36,6 +36,7 @@ public class PaymentLinkWithInvoiceExample {
                     .price(25000L)
                     .unit("piece")
                     .taxPercentage(TaxPercentage.TEN)
+                    .itemCode("SP-001")
                     .build())
             .item(
                 PaymentLinkItem.builder()
@@ -44,6 +45,7 @@ public class PaymentLinkWithInvoiceExample {
                     .price(15000L)
                     .unit("piece")
                     .taxPercentage(TaxPercentage.TEN)
+                    .itemCode("SP-002")
                     .build())
             .item(
                 PaymentLinkItem.builder()
@@ -52,6 +54,7 @@ public class PaymentLinkWithInvoiceExample {
                     .price(50000L)
                     .unit("piece")
                     .taxPercentage(TaxPercentage.TEN)
+                    .itemCode("SP-003")
                     .build())
 
             // invoice configuration
